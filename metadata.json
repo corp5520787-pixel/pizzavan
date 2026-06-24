@@ -1,0 +1,6 @@
+{
+  "name": "PIZZAVAN",
+  "description": "Sitio web cinematográfico premium con timeline vertical animado para PIZZAVAN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
